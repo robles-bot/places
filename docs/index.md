@@ -4,6 +4,8 @@ A running log of spots we've visited and places we want to check out.
 
 To import to Google My Maps, download [`places.csv`](places.csv) and use the **Location** column for geocoding.
 
+[Back to portfolio](https://robles-bot.github.io)
+
 ---
 
 ??? note "Alhambra (2)"
