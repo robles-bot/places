@@ -1,0 +1,14 @@
+site_name: Places
+site_url: https://robles-bot.github.io/places/
+repo_url: https://github.com/robles-bot/places
+theme:
+  name: material
+  features:
+    - search.suggest
+plugins:
+  - search
+markdown_extensions:
+  - admonition
+  - pymdownx.superfences
+  - pymdownx.details
+  - attr_list
